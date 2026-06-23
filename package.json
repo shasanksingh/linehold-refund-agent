@@ -1,0 +1,23 @@
+{
+  "name": "linehold-refund-agent",
+  "version": "1.0.0",
+  "description": "AI customer support refund agent vertical slice with CRM data, policy tools, chat, voice controls, and admin reasoning logs.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite --config frontend/vite.config.js",
+    "start": "node server.js",
+    "build": "vite build --config frontend/vite.config.js",
+    "test": "node scripts/smoke-test.js",
+    "smoke": "node scripts/smoke-test.js"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "vite": "^6.4.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

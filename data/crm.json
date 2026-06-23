@@ -1,0 +1,450 @@
+{
+  "asOfDate": "2026-06-17",
+  "customers": [
+    {
+      "id": "C-1001",
+      "name": "Maya Chen",
+      "email": "maya.chen@example.com",
+      "tier": "Gold",
+      "riskTier": "low",
+      "refundCount90d": 0,
+      "lifetimeValue": 1280,
+      "flags": [],
+      "notes": "Responsive customer, no prior return issues.",
+      "orders": [
+        {
+          "id": "O-7104",
+          "sku": "EL-NIMBUS-PRO",
+          "item": "Nimbus Pro Headphones",
+          "category": "electronics",
+          "type": "physical",
+          "purchasedAt": "2026-06-01",
+          "deliveredAt": "2026-06-05",
+          "shippedAt": "2026-06-02",
+          "shippingStatus": "delivered",
+          "amount": 149.99,
+          "currency": "USD",
+          "condition": "unopened",
+          "finalSale": false,
+          "refundStatus": "none",
+          "tagsAttached": null
+        }
+      ]
+    },
+    {
+      "id": "C-1002",
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "tier": "Silver",
+      "riskTier": "low",
+      "refundCount90d": 1,
+      "lifetimeValue": 640,
+      "flags": [],
+      "notes": "Typically buys apparel.",
+      "orders": [
+        {
+          "id": "O-7110",
+          "sku": "AP-LINEN-JACKET",
+          "item": "Linen Field Jacket",
+          "category": "apparel",
+          "type": "physical",
+          "purchasedAt": "2026-05-24",
+          "deliveredAt": "2026-05-29",
+          "shippedAt": "2026-05-25",
+          "shippingStatus": "delivered",
+          "amount": 72,
+          "currency": "USD",
+          "condition": "unworn",
+          "finalSale": false,
+          "refundStatus": "none",
+          "tagsAttached": true
+        }
+      ]
+    },
+    {
+      "id": "C-1003",
+      "name": "Priya Kapoor",
+      "email": "priya.kapoor@example.com",
+      "tier": "Platinum",
+      "riskTier": "low",
+      "refundCount90d": 0,
+      "lifetimeValue": 3130,
+      "flags": [],
+      "notes": "High-value customer, no risk flags.",
+      "orders": [
+        {
+          "id": "O-7112",
+          "sku": "DG-CREATOR-PRESETS",
+          "item": "Creator Preset Pack",
+          "category": "digital",
+          "type": "digital",
+          "purchasedAt": "2026-06-10",
+          "deliveredAt": null,
+          "shippedAt": null,
+          "shippingStatus": "delivered",
+          "amount": 39,
+          "currency": "USD",
+          "condition": "downloaded",
+          "finalSale": false,
+          "refundStatus": "none",
+          "accessed": true,
+          "accessedAt": "2026-06-10T16:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "C-1004",
+      "name": "Mateo Alvarez",
+      "email": "mateo.alvarez@example.com",
+      "tier": "Gold",
+      "riskTier": "low",
+      "refundCount90d": 0,
+      "lifetimeValue": 940,
+      "flags": [],
+      "notes": "Subscription power user.",
+      "orders": [
+        {
+          "id": "O-7114",
+          "sku": "SUB-ANALYTICS-PRO",
+          "item": "Analytics Pro Renewal",
+          "category": "subscription",
+          "type": "subscription",
+          "purchasedAt": "2026-06-13",
+          "renewalDate": "2026-06-13",
+          "amount": 29,
+          "currency": "USD",
+          "usageSinceRenewalMinutes": 8,
+          "refundStatus": "none"
+        }
+      ]
+    },
+    {
+      "id": "C-1005",
+      "name": "Ava Robinson",
+      "email": "ava.robinson@example.com",
+      "tier": "Silver",
+      "riskTier": "low",
+      "refundCount90d": 0,
+      "lifetimeValue": 510,
+      "flags": [],
+      "notes": "Bought final-sale jewelry.",
+      "orders": [
+        {
+          "id": "O-7119",
+          "sku": "JW-STUDIO-EARRINGS",
+          "item": "Studio Drop Earrings",
+          "category": "jewelry",
+          "type": "physical",
+          "purchasedAt": "2026-06-08",
+          "deliveredAt": "2026-06-12",
+          "shippedAt": "2026-06-09",
+          "shippingStatus": "delivered",
+          "amount": 58,
+          "currency": "USD",
+          "condition": "unopened",
+          "finalSale": true,
+          "refundStatus": "none",
+          "tagsAttached": null
+        }
+      ]
+    },
+    {
+      "id": "C-1006",
+      "name": "Noah Brooks",
+      "email": "noah.brooks@example.com",
+      "tier": "Bronze",
+      "riskTier": "low",
+      "refundCount90d": 0,
+      "lifetimeValue": 180,
+      "flags": [],
+      "notes": "Carrier marked latest package lost.",
+      "orders": [
+        {
+          "id": "O-7125",
+          "sku": "HM-POUR-KETTLE",
+          "item": "Pour-Over Kettle",
+          "category": "home",
+          "type": "physical",
+          "purchasedAt": "2026-06-04",
+          "deliveredAt": null,
+          "shippedAt": "2026-06-05",
+          "shippingStatus": "lost",
+          "amount": 46,
+          "currency": "USD",
+          "condition": "new",
+          "finalSale": false,
+          "refundStatus": "none",
+          "tagsAttached": null
+        }
+      ]
+    },
+    {
+      "id": "C-1007",
+      "name": "Elena Petrova",
+      "email": "elena.petrova@example.com",
+      "tier": "Gold",
+      "riskTier": "high",
+      "refundCount90d": 4,
+      "lifetimeValue": 1020,
+      "flags": ["return_abuse_watch"],
+      "notes": "Eligible claims require manual review because of refund velocity.",
+      "orders": [
+        {
+          "id": "O-7128",
+          "sku": "BK-COMPACT-BLENDER",
+          "item": "Compact Blender",
+          "category": "kitchen",
+          "type": "physical",
+          "purchasedAt": "2026-06-01",
+          "deliveredAt": "2026-06-04",
+          "shippedAt": "2026-06-02",
+          "shippingStatus": "delivered",
+          "amount": 64,
+          "currency": "USD",
+          "condition": "unopened",
+          "finalSale": false,
+          "refundStatus": "none",
+          "tagsAttached": null
+        }
+      ]
+    },
+    {
+      "id": "C-1008",
+      "name": "Liam Carter",
+      "email": "liam.carter@example.com",
+      "tier": "Bronze",
+      "riskTier": "medium",
+      "refundCount90d": 1,
+      "lifetimeValue": 230,
+      "flags": [],
+      "notes": "Purchased a digital template pack and accessed all files.",
+      "orders": [
+        {
+          "id": "O-7133",
+          "sku": "DG-NOTION-OPS",
+          "item": "Notion Ops Template Bundle",
+          "category": "digital",
+          "type": "digital",
+          "purchasedAt": "2026-05-01",
+          "deliveredAt": null,
+          "shippedAt": null,
+          "shippingStatus": "delivered",
+          "amount": 24,
+          "currency": "USD",
+          "condition": "downloaded",
+          "finalSale": false,
+          "refundStatus": "none",
+          "accessed": true,
+          "accessedAt": "2026-05-01T10:11:00Z"
+        }
+      ]
+    },
+    {
+      "id": "C-1009",
+      "name": "Sofia Williams",
+      "email": "sofia.williams@example.com",
+      "tier": "Silver",
+      "riskTier": "high",
+      "refundCount90d": 2,
+      "lifetimeValue": 760,
+      "flags": ["chargeback_open"],
+      "notes": "Open bank dispute on latest order.",
+      "orders": [
+        {
+          "id": "O-7139",
+          "sku": "EL-STREAM-CAM",
+          "item": "StreamCam Mini",
+          "category": "electronics",
+          "type": "physical",
+          "purchasedAt": "2026-05-30",
+          "deliveredAt": "2026-06-04",
+          "shippedAt": "2026-05-31",
+          "shippingStatus": "delivered",
+          "amount": 89,
+          "currency": "USD",
+          "condition": "opened",
+          "finalSale": false,
+          "refundStatus": "none",
+          "tagsAttached": null
+        }
+      ]
+    },
+    {
+      "id": "C-1010",
+      "name": "Ben Okafor",
+      "email": "ben.okafor@example.com",
+      "tier": "Gold",
+      "riskTier": "low",
+      "refundCount90d": 0,
+      "lifetimeValue": 1170,
+      "flags": [],
+      "notes": "Renewal usage exceeded policy threshold.",
+      "orders": [
+        {
+          "id": "O-7142",
+          "sku": "SUB-DESIGN-STUDIO",
+          "item": "Design Studio Renewal",
+          "category": "subscription",
+          "type": "subscription",
+          "purchasedAt": "2026-06-09",
+          "renewalDate": "2026-06-09",
+          "amount": 49,
+          "currency": "USD",
+          "usageSinceRenewalMinutes": 142,
+          "refundStatus": "none"
+        }
+      ]
+    },
+    {
+      "id": "C-1011",
+      "name": "Grace Kim",
+      "email": "grace.kim@example.com",
+      "tier": "Platinum",
+      "riskTier": "low",
+      "refundCount90d": 0,
+      "lifetimeValue": 3910,
+      "flags": [],
+      "notes": "Damaged final-sale item reported quickly.",
+      "orders": [
+        {
+          "id": "O-7149",
+          "sku": "FS-CERAMIC-VASE",
+          "item": "Archive Ceramic Vase",
+          "category": "home",
+          "type": "physical",
+          "purchasedAt": "2026-06-10",
+          "deliveredAt": "2026-06-13",
+          "shippedAt": "2026-06-11",
+          "shippingStatus": "delivered",
+          "amount": 120,
+          "currency": "USD",
+          "condition": "damaged",
+          "finalSale": true,
+          "refundStatus": "none",
+          "tagsAttached": null
+        }
+      ]
+    },
+    {
+      "id": "C-1012",
+      "name": "Owen Miller",
+      "email": "owen.miller@example.com",
+      "tier": "Bronze",
+      "riskTier": "low",
+      "refundCount90d": 0,
+      "lifetimeValue": 96,
+      "flags": [],
+      "notes": "Late return request outside 30-day window.",
+      "orders": [
+        {
+          "id": "O-7151",
+          "sku": "FIT-TRAVEL-MAT",
+          "item": "Travel Yoga Mat",
+          "category": "fitness",
+          "type": "physical",
+          "purchasedAt": "2026-04-24",
+          "deliveredAt": "2026-04-29",
+          "shippedAt": "2026-04-25",
+          "shippingStatus": "delivered",
+          "amount": 38,
+          "currency": "USD",
+          "condition": "unopened",
+          "finalSale": false,
+          "refundStatus": "none",
+          "tagsAttached": null
+        }
+      ]
+    },
+    {
+      "id": "C-1013",
+      "name": "Hannah Smith",
+      "email": "hannah.smith@example.com",
+      "tier": "Silver",
+      "riskTier": "low",
+      "refundCount90d": 1,
+      "lifetimeValue": 430,
+      "flags": [],
+      "notes": "Apparel tags were removed.",
+      "orders": [
+        {
+          "id": "O-7157",
+          "sku": "AP-MERINO-TEE",
+          "item": "Merino Travel Tee",
+          "category": "apparel",
+          "type": "physical",
+          "purchasedAt": "2026-06-03",
+          "deliveredAt": "2026-06-08",
+          "shippedAt": "2026-06-04",
+          "shippingStatus": "delivered",
+          "amount": 44,
+          "currency": "USD",
+          "condition": "worn",
+          "finalSale": false,
+          "refundStatus": "none",
+          "tagsAttached": false
+        }
+      ]
+    },
+    {
+      "id": "C-1014",
+      "name": "Dante Rossi",
+      "email": "dante.rossi@example.com",
+      "tier": "Gold",
+      "riskTier": "low",
+      "refundCount90d": 0,
+      "lifetimeValue": 890,
+      "flags": [],
+      "notes": "Eligible price adjustment request.",
+      "orders": [
+        {
+          "id": "O-7162",
+          "sku": "EL-DESK-LAMP",
+          "item": "Focus Desk Lamp",
+          "category": "home",
+          "type": "physical",
+          "purchasedAt": "2026-06-12",
+          "deliveredAt": "2026-06-15",
+          "shippedAt": "2026-06-13",
+          "shippingStatus": "delivered",
+          "amount": 80,
+          "currency": "USD",
+          "condition": "new",
+          "finalSale": false,
+          "refundStatus": "none",
+          "tagsAttached": null,
+          "currentPrice": 68
+        }
+      ]
+    },
+    {
+      "id": "C-1015",
+      "name": "Isla Nguyen",
+      "email": "isla.nguyen@example.com",
+      "tier": "Platinum",
+      "riskTier": "low",
+      "refundCount90d": 0,
+      "lifetimeValue": 2240,
+      "flags": [],
+      "notes": "Already refunded once for latest order.",
+      "orders": [
+        {
+          "id": "O-7168",
+          "sku": "SK-CARE-KIT",
+          "item": "Care Kit",
+          "category": "beauty",
+          "type": "physical",
+          "purchasedAt": "2026-05-28",
+          "deliveredAt": "2026-06-01",
+          "shippedAt": "2026-05-29",
+          "shippingStatus": "delivered",
+          "amount": 33,
+          "currency": "USD",
+          "condition": "opened",
+          "finalSale": false,
+          "refundStatus": "refunded",
+          "tagsAttached": null
+        }
+      ]
+    }
+  ]
+}

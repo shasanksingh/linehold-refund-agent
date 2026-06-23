@@ -1,0 +1,11 @@
+node_modules/
+.env
+.DS_Store
+npm-debug.log*
+yarn-error.log*
+coverage/
+dist/
+*.local
+server.*.log
+*.zip
+LOOM_RECORDING_SCRIPT.md
